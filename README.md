@@ -1,0 +1,2 @@
+# Garbage-SMS-Classifier-Agent-Based-on-Hugging-Face-Ecosystem
+A Chinese spam SMS classifier based on Hugging Face, with three solutions: BERT full fine-tuning (99.8% accuracy), Qwen LLM zero-shot (~97% accuracy), and GPT2 + rule engine (91.75% accuracy). It tackles 1:9 data imbalance, covering full preprocessing-training-evaluation-inference workflow, with accuracy/resource trade-offs for varied scenarios.
